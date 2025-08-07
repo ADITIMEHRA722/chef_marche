@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "637205305240",
+    "project_id": "chefs-marche-app",
+    "storage_bucket": "chefs-marche-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:637205305240:android:7760bcfc5d7179e617bded",
+        "android_client_info": {
+          "package_name": "com.example.chef_marche"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADFQ2_mu3QoZLkG2oAcb9N9HO0qptXz1U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
